@@ -1,6 +1,6 @@
-package com.mtspadda.transit;
+package com.mtspadda.transit.gtfs;
 
-import com.mtspadda.transit.gtfs.GtfsImportService;
+import com.mtspadda.transit.TestcontainersConfiguration;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.springframework.beans.factory.annotation.Autowired;

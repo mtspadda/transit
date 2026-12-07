@@ -1,6 +1,5 @@
-package com.mtspadda.transit;
+package com.mtspadda.transit.gtfs;
 
-import com.mtspadda.transit.gtfs.GtfsCsvReader;
 import com.mtspadda.transit.gtfs.row.StopRow;
 import org.junit.jupiter.api.Test;
 
